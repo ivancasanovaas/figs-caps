@@ -1,6 +1,6 @@
 # figs&caps
 
-A small quadern 📔 I made for turning a quarter of a century. One drawing and one caption for every year from 2002 to 2026.
+A small quadern 📔 I made for turning a quarter of a century. One figure and one caption for every year from 2002 to 2026.
 
 📖 Turn the pages: https://ivancasanovaas.github.io/figs-caps/
 
